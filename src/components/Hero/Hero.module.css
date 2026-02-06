@@ -1,0 +1,59 @@
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  gap: 2rem; /* space between text and profile */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  transform: rotateX(5deg) rotateY(-5deg);
+  transition: transform 0.5s;
+}
+
+.hero:hover h1 {
+  transform: rotateX(0deg) rotateY(0deg);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+/* Profile image */
+.profile img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #00bcd4; /* techy border */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.05);
+}
+
+/* DARK MODE */
+body.dark .hero {
+  background: #0F1A14;
+}
+
+body.dark .hero h1 {
+  color: #E6F2E6;
+}
+
+body.dark .hero p {
+  color: #B7C9B6;
+}
+
+body.dark .profile img {
+  border-color: #7FAF7B; /* olive accent for dark mode */
+}

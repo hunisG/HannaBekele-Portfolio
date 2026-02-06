@@ -1,0 +1,63 @@
+.projects {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.projects h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--primary);
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.card {
+  width: 260px;
+  height: 360px;
+  perspective: 1000px;
+  text-decoration: none;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  background: #dce8d3;
+  border-radius: 14px;
+  padding: 1rem; /* ⬅ reduced padding */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* ⬅ better spacing */
+  align-items: center;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.card:hover .card-inner {
+  transform: translateY(-6px) rotateY(6deg) rotateX(3deg);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  color: var(--text-light);
+}
+
+.card p {
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--text-light);
+}

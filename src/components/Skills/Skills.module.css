@@ -1,0 +1,104 @@
+.skills {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+/* SECTION TITLE */
+.skills h2 {
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+  color: var(--primary);
+}
+
+/* GROUP (Frontend / Backend / Database etc.) */
+.group {
+  margin-bottom: 3.5rem;
+}
+
+.group h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1.8rem;
+  color: var(--primary);
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* ========================= */
+/* SKILL CARD – LIGHT MODE */
+/* ========================= */
+.card {
+  width: 140px;
+  height: 120px;
+
+  /* 🔵 CLEARLY NOT WHITE */
+  background: linear-gradient(
+    145deg,
+    #c7dff5,
+    #9fc5e8
+  );
+
+  border-radius: 18px;
+  border: 1px solid #7db7e8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow:
+    0 8px 20px rgba(56, 189, 248, 0.25),
+    inset 0 1px 0 rgba(255,255,255,0.6);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HOVER – TECH FEEL */
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow:
+    0 15px 35px rgba(56, 189, 248, 0.45);
+}
+
+/* ICON */
+.icon {
+  font-size: 2.2rem;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+/* SKILL NAME */
+.card p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ========================= */
+/* 🌑 DARK MODE */
+/* ========================= */
+body.dark .card {
+  background: linear-gradient(
+    145deg,
+    #0f172a,
+    #020617
+  );
+
+  border: 1px solid #1e293b;
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.6);
+}
+
+body.dark .card p {
+  color: #38BDF8; /* neon blue */
+}
+
+body.dark .icon {
+  color: #9FD39A; /* avocado glow */
+}

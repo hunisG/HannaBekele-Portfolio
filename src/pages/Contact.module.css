@@ -1,0 +1,39 @@
+.contact {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #f0f4f8; /* light mode background */
+  transition: background-color 0.3s ease;
+}
+
+.contact.dark {
+  background-color: #0f172a; /* dark mode background */
+}
+
+.contact h2 {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  color: #1e293b; /* light mode text */
+}
+
+.contact.dark h2 {
+  color: #38bdf8; /* dark mode text */
+}
+
+.contact p {
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.contact.dark p {
+  color: #e0f2fe;
+}
+
+.contact a.email {
+  color: #38bdf8;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.contact a.email:hover {
+  color: #0ea5e9;
+}

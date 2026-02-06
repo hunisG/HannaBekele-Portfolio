@@ -1,0 +1,30 @@
+:root {
+  --bg-light: #f4f4f4;
+  --bg-dark: #111;
+  --text-light: #111;
+  --text-dark: #fff;
+  --primary: #00bcd4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: all 0.3s ease;
+}
+
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+}

@@ -1,0 +1,27 @@
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav a {
+  color: white;
+  font-weight: bold;
+}
+
+.themeBtn {
+  margin-left: 20px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #fff;
+  color: var(--primary);
+  font-weight: bold;
+}
